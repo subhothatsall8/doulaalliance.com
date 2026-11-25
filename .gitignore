@@ -1,0 +1,29 @@
+node_modules/
+.vscode/
+.idea/
+
+# Security & Environment Variables
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Installers, Backups & Large Binaries
+*.exe
+*.msi
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.wpress
+*.apk
+*.aab
+*.gguf
+*.iso
+*.dmg
+*.bak
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+*.log
